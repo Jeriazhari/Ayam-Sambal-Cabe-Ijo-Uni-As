@@ -1,0 +1,573 @@
+<!DOCTYPE html><html class="light" lang="id" style=""><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>Ayam Sambal Cabe Ijo Uni As | Pedas Gurih Otentik</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,400;7..72,600;7..72,700&amp;family=Be+Vietnam+Pro:wght@400;600;700&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "surface-container-highest": "#e2e2e2",
+                        "on-error-container": "#93000a",
+                        "inverse-primary": "#88d982",
+                        "on-secondary": "#ffffff",
+                        "on-tertiary-container": "#ffedeb",
+                        "inverse-on-surface": "#f0f1f1",
+                        "surface-container": "#eeeeee",
+                        "on-tertiary": "#ffffff",
+                        "primary": "#0d631b",
+                        "error": "#ba1a1a",
+                        "primary-fixed": "#a3f69c",
+                        "secondary-container": "#fdc003",
+                        "tertiary-container": "#d02d2d",
+                        "outline": "#707a6c",
+                        "surface-container-high": "#e8e8e8",
+                        "on-primary-fixed": "#002204",
+                        "on-primary-fixed-variant": "#005312",
+                        "primary-container": "#2e7d32",
+                        "surface-variant": "#e2e2e2",
+                        "background": "#f9f9f9",
+                        "secondary": "#785900",
+                        "surface-dim": "#dadada",
+                        "surface-container-low": "#f3f3f3",
+                        "on-secondary-container": "#6c5000",
+                        "on-background": "#1a1c1c",
+                        "primary-fixed-dim": "#88d982",
+                        "surface": "#f9f9f9",
+                        "on-primary": "#ffffff",
+                        "outline-variant": "#bfcaba",
+                        "surface-bright": "#f9f9f9",
+                        "tertiary-fixed": "#ffdad6",
+                        "on-primary-container": "#cbffc2",
+                        "on-tertiary-fixed": "#410003",
+                        "on-secondary-fixed": "#261a00",
+                        "on-secondary-fixed-variant": "#5b4300",
+                        "surface-container-lowest": "#ffffff",
+                        "error-container": "#ffdad6",
+                        "surface-tint": "#1b6d24",
+                        "secondary-fixed-dim": "#fabd00",
+                        "tertiary": "#ac0c18",
+                        "on-error": "#ffffff",
+                        "on-surface": "#1a1c1c",
+                        "inverse-surface": "#2f3131",
+                        "secondary-fixed": "#ffdf9e",
+                        "on-surface-variant": "#40493d",
+                        "tertiary-fixed-dim": "#ffb3ac",
+                        "on-tertiary-fixed-variant": "#930010"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "spacing": {
+                        "gutter": "24px",
+                        "base": "8px",
+                        "margin-mobile": "16px",
+                        "container-max": "1200px",
+                        "stack-md": "24px",
+                        "stack-sm": "12px",
+                        "stack-lg": "48px",
+                        "margin-desktop": "48px"
+                    },
+                    "fontFamily": {
+                        "headline-lg": ["Literata"],
+                        "display-lg": ["Literata"],
+                        "body-lg": ["Be Vietnam Pro"],
+                        "label-sm": ["Be Vietnam Pro"],
+                        "body-md": ["Be Vietnam Pro"],
+                        "title-md": ["Literata"],
+                        "headline-lg-mobile": ["Literata"]
+                    },
+                    "fontSize": {
+                        "headline-lg": ["32px", {"lineHeight": "40px", "fontWeight": "600"}],
+                        "display-lg": ["48px", {"lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                        "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+                        "label-sm": ["12px", {"lineHeight": "16px", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                        "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                        "title-md": ["20px", {"lineHeight": "28px", "fontWeight": "600"}],
+                        "headline-lg-mobile": ["28px", {"lineHeight": "36px", "fontWeight": "600"}]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        .minangkabau-divider {
+            height: 48px;
+            background-image: url("data:image/svg+xml,%3Csvg width='100' height='48' viewBox='0 0 100 48' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M0 24 Q25 0 50 24 Q75 48 100 24' fill='none' stroke='%230d631b' stroke-width='1' opacity='0.2'/%3E%3C/svg%3E");
+            background-repeat: repeat-x;
+        }
+        .glass-card {
+            background: rgba(255, 255, 255, 0.8);
+            backdrop-filter: blur(8px);
+            border: 1px solid rgba(255, 255, 255, 0.3);
+        }
+        .cart-drawer {
+            transform: translateX(100%);
+            transition: transform 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        .cart-drawer.open {
+            transform: translateX(0);
+        }
+    </style>
+</head>
+<body class="bg-background text-on-surface font-body-md selection:bg-primary-fixed selection:text-on-primary-fixed">
+<!-- TopNavBar -->
+<header class="bg-surface/90 backdrop-blur-md sticky top-0 z-50 border-b border-outline-variant/30 shadow-sm">
+<nav class="flex justify-between items-center w-full px-margin-mobile md:px-margin-desktop py-4 max-w-container-max mx-auto">
+<div class="flex items-center gap-4">
+<img alt="Uni As Logo" class="h-12 w-auto object-contain" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBTC2RySrkhfcGddxEvpTALuW3hrNeSBCS47I6oE6yXfV7GZPWz_9F5p6QD7EECIY-Q9ODaIG9oRb-tM1V6jb3j2NjutbkUC_6fsDfdLpuJvtmmsn5T3LNw_oGWrWKUB061so6c1IcD-cpKAFll9XmAlsXSfRFP53zvHZar1lvNmzwGBYDa0RpzURUMmaeGzCLlEowSslHhj_r-HyxB0BOM2wK5LNAOaO6568-bz4b6KBS7bvt64OwL1QDwTll12NxD1hA">
+<span class="font-display-lg text-headline-lg-mobile md:text-headline-lg text-primary italic">Ayam Sambal Cabe Ijo Uni As</span>
+</div>
+<div class="hidden md:flex items-center gap-gutter">
+<a class="font-label-sm text-label-sm text-primary font-bold border-b-2 border-secondary" href="#">Beranda</a>
+<a class="font-label-sm text-label-sm text-on-surface-variant hover:text-primary transition-colors" href="#katalog">Menu</a>
+<a class="font-label-sm text-label-sm text-on-surface-variant hover:text-primary transition-colors" href="#faq">FAQ</a>
+<a class="font-label-sm text-label-sm text-on-surface-variant hover:text-primary transition-colors" href="#kontak">Kontak</a>
+</div>
+<button class="relative p-2 rounded-full hover:bg-surface-container-low transition-all active:scale-90" onclick="toggleCart()">
+<span class="material-symbols-outlined text-primary">shopping_cart</span>
+<span class="absolute top-0 right-0 bg-tertiary text-white text-[10px] font-bold h-5 w-5 flex items-center justify-center rounded-full border-2 border-surface" id="cart-badge">0</span>
+</button>
+</nav>
+</header>
+<!-- Hero Section -->
+<section class="relative h-[85vh] flex items-center overflow-hidden">
+<div class="absolute inset-0 z-0">
+<div class="absolute inset-0 bg-gradient-to-r from-black/70 via-black/40 to-transparent z-10"></div>
+<img alt="Delicious Ayam Cabe Ijo Hero" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCTwPtm3reYDAFGiOn0kOyzsjFRgkz-vPYhyduy2Gk__qq5uYBXr67iCIOzc1YUssyxZQBTciJ-9Inz6DhXpyj7uAENHtp2-6Feu5J1g83EWVd7xtVsRqLD6iXQOKweTrD1Fvv37WbuxRQSmbW4WTP3fM7LTmgZ9VVy1V2ulvKeGzRSX00Nmycdej1ZSzlyJUyVp7kA8-7C15aVmSgAnIObY6OvjUxE9xo2hUvceLR0fEPMKuFQ8Zfffw">
+</div>
+<div class="relative z-20 px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto w-full">
+<div class="max-w-2xl text-white space-y-stack-md">
+<h1 class="font-display-lg text-4xl md:text-6xl leading-tight">Pedas Gurih Otentik Khas Padang</h1>
+<p class="font-body-lg text-lg md:text-xl opacity-90 leading-relaxed">
+                    Nikmati kelezatan Ayam Goreng empuk dipadu dengan Sambal Cabe Ijo racikan resep rahasia Uni As dalam setiap gigitan.
+                </p>
+<div class="pt-4 flex gap-4">
+<button class="bg-tertiary hover:bg-tertiary-container text-white px-8 py-4 rounded-full font-bold shadow-lg transform transition hover:-translate-y-1 active:scale-95 flex items-center gap-2">
+                        Pesan Sekarang via WA
+                        <span class="material-symbols-outlined">send</span>
+</button>
+<a class="bg-secondary-container text-on-secondary-container px-8 py-4 rounded-full font-bold shadow-lg transform transition hover:-translate-y-1 active:scale-95 text-center" href="#katalog">
+                        Lihat Menu
+                    </a>
+</div>
+</div>
+</div>
+</section>
+<!-- Minangkabau Divider -->
+<div class="minangkabau-divider my-stack-lg"></div>
+<!-- Product Catalog -->
+<section class="px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto py-stack-lg" id="katalog">
+<div class="text-center mb-stack-lg space-y-2">
+<span class="text-secondary font-bold tracking-widest text-xs uppercase">Citarasa Nusantara</span>
+<h2 class="font-headline-lg text-headline-lg-mobile md:text-headline-lg text-on-surface">Menu Lengkap</h2>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-gutter">
+<!-- Card 1 -->
+<div class="bg-surface-container-lowest rounded-xl shadow-sm hover:shadow-xl transition-all group overflow-hidden border border-outline-variant/20 flex flex-col h-full">
+<div class="relative h-64 overflow-hidden">
+<div class="w-full h-full bg-cover bg-center transition-transform duration-500 group-hover:scale-110" style="background-image: url(&quot;https://lh3.googleusercontent.com/aida-public/AB6AXuCA5CCEodSCnKqPEfruihCeiPn3NdCwWKeHS1nNlUdPaXZDdqXvvNd_4gz6zit7BmbtWse5IXTnw9CjuIE1lMSvTVJrzNAuuZD7UlreKQ12dDveW4lZu-CeqQ_MDXiyQdnU1NwE-MlVF0IE3_xPSVB5YmFb7SswMsy_UnRv38dTnjpGL4DUnwnOA8MSH3a0_fGRhhzul3No93Ma0IN1Lp_Kr57m2yBub1MgsTzvUfCwmmWmcr7-jHG9GxI72z5n2nm4RdZuxRM0jwqpJG4&quot;);"></div>
+<div class="absolute top-4 left-4 bg-primary text-white px-3 py-1 rounded-full text-xs font-bold">Best Seller</div>
+</div>
+<div class="p-6 flex flex-col flex-grow">
+<h3 class="font-title-md text-title-md mb-2">Paket Komplit 1</h3>
+<p class="text-on-surface-variant text-sm flex-grow mb-4"></p><div><span style="font-size: 0.875rem;" class="">Ayam Paha Atas+Sambal Cabe ljo+Nasi+Lalapan</span></div><p class=""></p>
+<div class="flex justify-between items-center mt-auto">
+<span class="font-bold text-xl text-primary">Rp30.000</span>
+<button class="bg-primary text-white p-3 rounded-full hover:bg-primary-container transition-colors active:scale-90" onclick="addToCart('Paket Ayam Cabe Ijo Komplit', 25000)">
+<span class="material-symbols-outlined">add_shopping_cart</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Card 2 -->
+<div class="bg-surface-container-lowest rounded-xl shadow-sm hover:shadow-xl transition-all group overflow-hidden border border-outline-variant/20 flex flex-col h-full">
+<div class="relative h-64 overflow-hidden">
+<div class="w-full h-full bg-cover bg-center transition-transform duration-500 group-hover:scale-110" style="background-image: url(&quot;https://lh3.googleusercontent.com/aida-public/AB6AXuBbI0dWkI5Jlyz0bX7av03ET3mgGXUVZhezYQtz0yYfZ_1vxJrADFsPHQ8R-BV5FgQ07vTQGBLhDcoSJkLc0krOG9RZFt-obO3ybv9FkDErMvuuRWobljYDwdivKqa3cBWWw8s2wMywjvLftFnEX-0W8Yv00KHTLdQUM___UK9VqD6a59cJ1GQf3LKGjxNz6xWUKr-lnMA2384IC2zt9zk2Ph5jkkqktSnLxLclJWN1pFit_vNMwdvI-W_5Vml3l9jdLAji5rrzZ-ROk5M&quot;);"></div>
+</div>
+<div class="p-6 flex flex-col flex-grow">
+<h3 class="font-title-md text-title-md mb-2"></h3><h3 class="font-title-md text-title-md mb-2" style="--tw-border-spacing-y: 0; --tw-translate-x: 0; --tw-translate-y: 0; --tw-rotate: 0; --tw-skew-x: 0; --tw-skew-y: 0; --tw-scale-x: 1; --tw-scale-y: 1; --tw-pan-x: ; --tw-pan-y: ; --tw-pinch-zoom: ; --tw-scroll-snap-strictness: proximity; --tw-gradient-from-position: ; --tw-gradient-via-position: ; --tw-gradient-to-position: ; --tw-ordinal: ; --tw-slashed-zero: ; --tw-numeric-figure: ; --tw-numeric-spacing: ; --tw-numeric-fraction: ; --tw-ring-inset: ; --tw-ring-offset-width: 0px; --tw-ring-offset-color: #fff; --tw-ring-color: rgb(59 130 246 / 0.5); --tw-ring-offset-shadow: 0 0 #0000; --tw-ring-shadow: 0 0 #0000; --tw-shadow: 0 0 #0000; --tw-shadow-colored: 0 0 #0000; --tw-blur: ; --tw-brightness: ; --tw-contrast: ; --tw-grayscale: ; --tw-hue-rotate: ; --tw-invert: ; --tw-saturate: ; --tw-sepia: ; --tw-drop-shadow: ; --tw-backdrop-blur: ; --tw-backdrop-brightness: ; --tw-backdrop-contrast: ; --tw-backdrop-grayscale: ; --tw-backdrop-hue-rotate: ; --tw-backdrop-invert: ; --tw-backdrop-opacity: ; --tw-backdrop-saturate: ; --tw-backdrop-sepia: ; --tw-contain-size: ; --tw-contain-layout: ; --tw-contain-paint: ; --tw-contain-style: ; outline: none !important; box-shadow: none !important;">Paket Komplit 2</h3>
+<p class="text-on-surface-variant text-sm flex-grow mb-4"></p><div><span style="font-size: 0.875rem;" class="">Ayam Paha Bawah+Sambal Cabe Ijo+Nasi+Lalapan</span></div><p class=""></p>
+<div class="flex justify-between items-center mt-auto">
+<span class="font-bold text-xl text-primary">Rp30.000</span>
+<button class="bg-primary text-white p-3 rounded-full hover:bg-primary-container transition-colors active:scale-90" onclick="addToCart('Ayam Cabe Ijo (Ala Carte)', 18000)">
+<span class="material-symbols-outlined">add_shopping_cart</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Card 3 -->
+<div class="bg-surface-container-lowest rounded-xl shadow-sm hover:shadow-xl transition-all group overflow-hidden border border-outline-variant/20 flex flex-col h-full">
+<div class="relative h-64 overflow-hidden">
+<div class="w-full h-full bg-cover bg-center transition-transform duration-500 group-hover:scale-110" style="background-image: url(&quot;https://lh3.googleusercontent.com/aida-public/AB6AXuCtR8UXo2TW6BBfIUqWEt8mcFXFgD1Ljh1xHc_PVEDWq9WlwopxJTmlmitzx17jJPosheudck7T03N8n-FACmg07FK594UBsIPK15nWrQsfN-PnMYoHPBW9yWFj5CKdjyoJ40VRQO5TlP2xRmjnf8g404xJ9VlsiJzKBsXH9DdBAGrPCQ5IQPBRTup5tDIpIPsOB7qewU0P3aR9NQ_1PfdFvSNWPsF2bddb_95G_Xd30BbrZI99z0WUosqGsw3t4omUx0vDHCoDmjGanFk&quot;);"></div>
+</div>
+<div class="p-6 flex flex-col flex-grow">
+<h3 class="font-title-md text-title-md mb-2"></h3><h3 class="font-title-md text-title-md mb-2" style="--tw-border-spacing-y: 0; --tw-translate-x: 0; --tw-translate-y: 0; --tw-rotate: 0; --tw-skew-x: 0; --tw-skew-y: 0; --tw-scale-x: 1; --tw-scale-y: 1; --tw-pan-x: ; --tw-pan-y: ; --tw-pinch-zoom: ; --tw-scroll-snap-strictness: proximity; --tw-gradient-from-position: ; --tw-gradient-via-position: ; --tw-gradient-to-position: ; --tw-ordinal: ; --tw-slashed-zero: ; --tw-numeric-figure: ; --tw-numeric-spacing: ; --tw-numeric-fraction: ; --tw-ring-inset: ; --tw-ring-offset-width: 0px; --tw-ring-offset-color: #fff; --tw-ring-color: rgb(59 130 246 / 0.5); --tw-ring-offset-shadow: 0 0 #0000; --tw-ring-shadow: 0 0 #0000; --tw-shadow: 0 0 #0000; --tw-shadow-colored: 0 0 #0000; --tw-blur: ; --tw-brightness: ; --tw-contrast: ; --tw-grayscale: ; --tw-hue-rotate: ; --tw-invert: ; --tw-saturate: ; --tw-sepia: ; --tw-drop-shadow: ; --tw-backdrop-blur: ; --tw-backdrop-brightness: ; --tw-backdrop-contrast: ; --tw-backdrop-grayscale: ; --tw-backdrop-hue-rotate: ; --tw-backdrop-invert: ; --tw-backdrop-opacity: ; --tw-backdrop-saturate: ; --tw-backdrop-sepia: ; --tw-contain-size: ; --tw-contain-layout: ; --tw-contain-paint: ; --tw-contain-style: ; outline: none !important; box-shadow: none !important;">Paket Komplit 3</h3>
+<p class="text-on-surface-variant text-sm flex-grow mb-4"></p><div><span style="font-size: 0.875rem;" class="">Ayam Dada+Sambal Cabe Ijo+Nasi+Lalapan</span></div><p class=""></p>
+<div class="flex justify-between items-center mt-auto">
+<span class="font-bold text-xl text-primary">Rp30.000</span>
+<button class="bg-primary text-white p-3 rounded-full hover:bg-primary-container transition-colors active:scale-90" onclick="addToCart('Sambal Cabe Ijo Jar', 30000)">
+<span class="material-symbols-outlined">add_shopping_cart</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Card 4 -->
+<div class="bg-surface-container-lowest rounded-xl shadow-sm hover:shadow-xl transition-all group overflow-hidden border border-outline-variant/20 flex flex-col h-full">
+<div class="relative h-64 overflow-hidden">
+<div class="w-full h-full bg-cover bg-center transition-transform duration-500 group-hover:scale-110" style="background-image: url(&quot;https://lh3.googleusercontent.com/aida-public/AB6AXuChb3xMIXcEWLR4tUUp55k5MYxCb5Jv2ePXJJxcIkDKvOMPS7G2opDdwWao7aZNNI4p8N8kn_NEKlcHIt4reepp0rUdZpvB-QgbCXMpHGzed7fo3D1WbfyGSRoPaJT6iP08oaMWKhkFR53Vuxu2kcTPx5zXpE3LkNL0nudFHC_tbqoNdkrq2yJKmVK3TFUbHa2hIHh6IivJrVX3VSPeCJ-R4WEP5rp40OagouyBNrR-C-ekEbjLQuyujqSP_CLbgdpuoLbxstngkYcG59g&quot;);"></div>
+</div>
+<div class="p-6 flex flex-col flex-grow">
+<h3 class="font-title-md text-title-md mb-2">Ayam Cabe Ijo 1</h3>
+<p class="text-on-surface-variant text-sm flex-grow mb-4">Paha Atas+Sambal Cabe ljo+Lalapan</p>
+<div class="flex justify-between items-center mt-auto">
+<span class="font-bold text-xl text-primary">Rp25.000</span>
+<button class="bg-primary text-white p-3 rounded-full hover:bg-primary-container transition-colors active:scale-90" onclick="addToCart('Paket Bebek Cabe Ijo', 35000)">
+<span class="material-symbols-outlined">add_shopping_cart</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Card 5 -->
+<div class="bg-surface-container-lowest rounded-xl shadow-sm hover:shadow-xl transition-all group overflow-hidden border border-outline-variant/20 flex flex-col h-full">
+<div class="relative h-64 overflow-hidden">
+<div class="w-full h-full bg-cover bg-center transition-transform duration-500 group-hover:scale-110" style="background-image: url(&quot;https://lh3.googleusercontent.com/aida-public/AB6AXuDaWyfgtKthzDfO4yesVpkwWj5rW86hJVKVIupuXPFe-mJnAO6W4na1Vg5sLM-zvlZ4aDeWHLVAiTpDjzQW_BaUsfXaqkKpeSZ5E3lAlsDzinfVAqNID_zQEzjUMUaW5QjONDj_pq0GSpiQFvOkkc3gGzouBY16PLWzpjwjh3oDdOOojlKu12jz80CZNXJqybKQPFf8j8r3FQNkul0ueQ-ACn8wWQgdq7lrUIYKbA0n4_1cAbt7-yLHvKcYeG2pZJejfT0pdjjroARe3L4&quot;);"></div>
+</div>
+<div class="p-6 flex flex-col flex-grow">
+<h3 class="font-title-md text-title-md mb-2"></h3><h3 class="font-title-md text-title-md mb-2" style="--tw-border-spacing-y: 0; --tw-translate-x: 0; --tw-translate-y: 0; --tw-rotate: 0; --tw-skew-x: 0; --tw-skew-y: 0; --tw-scale-x: 1; --tw-scale-y: 1; --tw-pan-x: ; --tw-pan-y: ; --tw-pinch-zoom: ; --tw-scroll-snap-strictness: proximity; --tw-gradient-from-position: ; --tw-gradient-via-position: ; --tw-gradient-to-position: ; --tw-ordinal: ; --tw-slashed-zero: ; --tw-numeric-figure: ; --tw-numeric-spacing: ; --tw-numeric-fraction: ; --tw-ring-inset: ; --tw-ring-offset-width: 0px; --tw-ring-offset-color: #fff; --tw-ring-color: rgb(59 130 246 / 0.5); --tw-ring-offset-shadow: 0 0 #0000; --tw-ring-shadow: 0 0 #0000; --tw-shadow: 0 0 #0000; --tw-shadow-colored: 0 0 #0000; --tw-blur: ; --tw-brightness: ; --tw-contrast: ; --tw-grayscale: ; --tw-hue-rotate: ; --tw-invert: ; --tw-saturate: ; --tw-sepia: ; --tw-drop-shadow: ; --tw-backdrop-blur: ; --tw-backdrop-brightness: ; --tw-backdrop-contrast: ; --tw-backdrop-grayscale: ; --tw-backdrop-hue-rotate: ; --tw-backdrop-invert: ; --tw-backdrop-opacity: ; --tw-backdrop-saturate: ; --tw-backdrop-sepia: ; --tw-contain-size: ; --tw-contain-layout: ; --tw-contain-paint: ; --tw-contain-style: ; outline: none !important; box-shadow: none !important;">Ayam Cabe Ijo 2</h3>
+<p class="text-on-surface-variant text-sm flex-grow mb-4"></p><div><span style="font-size: 0.875rem;" class="">Paha Bawah+Sambal Cabe ljo+Lalapan</span></div><p class=""></p>
+<div class="flex justify-between items-center mt-auto">
+<span class="font-bold text-xl text-primary">Rp25.000</span>
+<button class="bg-primary text-white p-3 rounded-full hover:bg-primary-container transition-colors active:scale-90" onclick="addToCart('Ayam Bakar Cabe Ijo', 20000)">
+<span class="material-symbols-outlined">add_shopping_cart</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Card 6 -->
+<div class="bg-surface-container-lowest rounded-xl shadow-sm hover:shadow-xl transition-all group overflow-hidden border border-outline-variant/20 flex flex-col h-full">
+<div class="relative h-64 overflow-hidden">
+<div class="w-full h-full bg-cover bg-center transition-transform duration-500 group-hover:scale-110" style="background-image: url(&quot;https://lh3.googleusercontent.com/aida-public/AB6AXuD5DrOXiRmPsPJMP2Ut3lDUqOD4Ua0iEpkdhGF_CBf3xeN1LUmxPxUKOsAFSHjUN9OT8vgLD2f9ZLuPMpt49a13b70a-Y4Hz1lpthID4XpYJGvJScQySXx9O4kJdyQJk4ScwTzcdbKroNwqXgvt1tM7KxtsPHGPYHmydGr5P_4wNvCyOPR3NuHKVVa4FVahWZ6cSW5nnUaaEMR2ePwoqM_gaY3zNbvrO5m8HGOqmuUSntYLdjQVEF8TiAh8cjmbcghZuFHQbpbptOLGcDI&quot;);"></div>
+</div>
+<div class="p-6 flex flex-col flex-grow">
+<h3 class="font-title-md text-title-md mb-2"></h3><h3 class="font-title-md text-title-md mb-2" style="--tw-border-spacing-y: 0; --tw-translate-x: 0; --tw-translate-y: 0; --tw-rotate: 0; --tw-skew-x: 0; --tw-skew-y: 0; --tw-scale-x: 1; --tw-scale-y: 1; --tw-pan-x: ; --tw-pan-y: ; --tw-pinch-zoom: ; --tw-scroll-snap-strictness: proximity; --tw-gradient-from-position: ; --tw-gradient-via-position: ; --tw-gradient-to-position: ; --tw-ordinal: ; --tw-slashed-zero: ; --tw-numeric-figure: ; --tw-numeric-spacing: ; --tw-numeric-fraction: ; --tw-ring-inset: ; --tw-ring-offset-width: 0px; --tw-ring-offset-color: #fff; --tw-ring-color: rgb(59 130 246 / 0.5); --tw-ring-offset-shadow: 0 0 #0000; --tw-ring-shadow: 0 0 #0000; --tw-shadow: 0 0 #0000; --tw-shadow-colored: 0 0 #0000; --tw-blur: ; --tw-brightness: ; --tw-contrast: ; --tw-grayscale: ; --tw-hue-rotate: ; --tw-invert: ; --tw-saturate: ; --tw-sepia: ; --tw-drop-shadow: ; --tw-backdrop-blur: ; --tw-backdrop-brightness: ; --tw-backdrop-contrast: ; --tw-backdrop-grayscale: ; --tw-backdrop-hue-rotate: ; --tw-backdrop-invert: ; --tw-backdrop-opacity: ; --tw-backdrop-saturate: ; --tw-backdrop-sepia: ; --tw-contain-size: ; --tw-contain-layout: ; --tw-contain-paint: ; --tw-contain-style: ; outline: none !important; box-shadow: none !important;">Ayam Cabe Ijo 3</h3>
+<p class="text-on-surface-variant text-sm flex-grow mb-4"></p><div><span style="font-size: 0.875rem;" class="">Dada+Sambal Cabe Ijo+Lalapan</span></div><p class=""></p>
+<div class="flex justify-between items-center mt-auto">
+<span class="font-bold text-xl text-primary">Rp25.000</span>
+<button class="bg-primary text-white p-3 rounded-full hover:bg-primary-container transition-colors active:scale-90" onclick="addToCart('Paket Nasi Box Hemat', 22000)">
+<span class="material-symbols-outlined">add_shopping_cart</span>
+</button>
+</div>
+</div>
+</div>
+<div class="bg-surface-container-lowest rounded-xl shadow-sm hover:shadow-xl transition-all group overflow-hidden border border-outline-variant/20 flex flex-col h-full">
+<div class="relative h-64 overflow-hidden">
+<div class="w-full h-full bg-cover bg-center transition-transform duration-500 group-hover:scale-110" style="background-image: url(&quot;https://lh3.googleusercontent.com/aida-public/AB6AXuDuK-XV0CU5OOxJEfNRwBH8tFbNAZ9EW4mm5QZWkVyI6Brt6L5BjtfMlEHs-xBhw7iG_jaKwfjzy72y6Qditx00L5twV_OpFmdQLYOPtSsUHqG7jTVX5DLoKKFXyExtk9lLsHfjUdhzE39g3H9joz7JyKPQa6PvQ7YFmX5I1PDvZtlTk0k6BP5nWS4SwWzLAtHKeEdrERtbnVj3SBNJPM8Cnku0EjdX-uBDxt3nu1C5k9Og3EWxlc6XbV4Ead2kq1e1ApopLigro_aDVpY&quot;);"></div>
+</div>
+<div class="p-6 flex flex-col flex-grow">
+<h3 class="font-title-md text-title-md mb-2">Nasi Putih</h3>
+<p class="text-on-surface-variant text-sm flex-grow mb-4">Nasi Putih</p>
+<div class="flex justify-between items-center mt-auto">
+<span class="font-bold text-xl text-primary">Rp8.000</span>
+<button class="bg-primary text-white p-3 rounded-full hover:bg-primary-container transition-colors active:scale-90" onclick="addToCart('Bebek Bakar Cabe Ijo', 35000)">
+<span class="material-symbols-outlined">add_shopping_cart</span>
+</button>
+</div>
+</div>
+</div><div class="bg-surface-container-lowest rounded-xl shadow-sm hover:shadow-xl transition-all group overflow-hidden border border-outline-variant/20 flex flex-col h-full">
+<div class="relative h-64 overflow-hidden">
+<div class="w-full h-full bg-cover bg-center transition-transform duration-500 group-hover:scale-110" style="background-image: url(&quot;https://lh3.googleusercontent.com/aida-public/AB6AXuBW_fBG4WnouBXo6Cwk2wU-P_WxJGY9uRTBQNHB8pSWrM8Iarw2ScHb_Kn4aeX-bXujD4NKuZXqkeOWMMzF0Yf_vMhUXsgZ9UhwAYXaZimu6vRwa2sJAuV1zgCGFq59ZWvbIauWIZDrRv0o_-EnaMD5jYoDjdWiREu7NuqeLvxB8FZ8vLWTDcHU_01oVpr2ZM_BuagCK3D79VvUu5vji-Xo2jw68tgLrNps4i41XSu0oluKy6mqh8L4jPmH8dYmz-3R2KgGcBfnU_GoRxM&quot;);"></div>
+</div>
+<div class="p-6 flex flex-col flex-grow">
+<h3 class="font-title-md text-title-md mb-2">Sambal Cabe Ijo Uni As</h3>
+<p class="text-on-surface-variant text-sm flex-grow mb-4">Sambal Cabe Ijo</p>
+<div class="flex justify-between items-center mt-auto">
+<span class="font-bold text-xl text-primary">Rp8.000</span>
+<button class="bg-primary text-white p-3 rounded-full hover:bg-primary-container transition-colors active:scale-90" onclick="addToCart('Paket Nasi Kuning Ayam Cabe Ijo', 28000)">
+<span class="material-symbols-outlined">add_shopping_cart</span>
+</button>
+</div>
+</div>
+</div></div>
+</section>
+<!-- Testimonials -->
+<section class="bg-surface-container-low py-stack-lg" id="testimoni">
+<div class="px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto">
+<h2 class="font-headline-lg text-center mb-stack-lg">Apa Kata Pelanggan Kami?</h2>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+<!-- Testimonial 1 -->
+<div class="bg-white p-8 rounded-xl border-l-4 border-primary shadow-sm space-y-4">
+<div class="flex text-secondary-container">
+<span class="material-symbols-outlined" style="font-variation-settings: &quot;FILL&quot; 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: &quot;FILL&quot; 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: &quot;FILL&quot; 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: &quot;FILL&quot; 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: &quot;FILL&quot; 1;">star</span>
+</div>
+<p class="italic text-on-surface-variant">"Sambalnya juara banget! Pedasnya pas, nggak bikin sakit perut tapi tetap nendang. Ayamnya empuk sampai ke tulang."</p>
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-full bg-primary-fixed-dim flex items-center justify-center font-bold text-primary">RD</div>
+<div>
+<p class="font-bold text-sm">Rina Dwi</p>
+<p class="text-xs text-outline">Pecinta Kuliner</p>
+</div>
+</div>
+</div>
+<!-- Testimonial 2 -->
+<div class="bg-white p-8 rounded-xl border-l-4 border-primary shadow-sm space-y-4">
+<div class="flex text-secondary-container">
+<span class="material-symbols-outlined" style="font-variation-settings: &quot;FILL&quot; 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: &quot;FILL&quot; 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: &quot;FILL&quot; 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: &quot;FILL&quot; 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: &quot;FILL&quot; 1;">star</span>
+</div>
+<p class="italic text-on-surface-variant">"Praktis banget kalau lagi malas masak hahaha beli aja disini!"</p><div><br></div><div><br></div><p class=""></p>
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-full bg-primary-fixed-dim flex items-center justify-center font-bold text-primary">AH</div>
+<div>
+<p class="font-bold text-sm">Andi H.</p>
+<p class="text-xs text-outline">Karyawan Swasta</p>
+</div>
+</div>
+</div>
+<!-- Testimonial 3 -->
+<div class="bg-white p-8 rounded-xl border-l-4 border-primary shadow-sm space-y-4">
+<div class="flex text-secondary-container">
+<span class="material-symbols-outlined" style="font-variation-settings: &quot;FILL&quot; 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: &quot;FILL&quot; 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: &quot;FILL&quot; 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: &quot;FILL&quot; 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: &quot;FILL&quot; 1;">star_half</span>
+</div>
+<p class="italic text-on-surface-variant">"Paket komplitnya worth it banget. Porsinya mengenyangkan dan rasanya benar-benar otentik seperti makan di Padang langsung."</p>
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-full bg-primary-fixed-dim flex items-center justify-center font-bold text-primary">MS</div>
+<div>
+<p class="font-bold text-sm">Maya Sari</p>
+<p class="text-xs text-outline">Ibu Rumah Tangga</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- FAQ Accordion -->
+<section class="px-margin-mobile md:px-margin-desktop max-w-2xl mx-auto py-stack-lg" id="faq">
+<h2 class="font-headline-lg text-center mb-stack-lg">Pertanyaan Umum (FAQ)</h2>
+<div class="space-y-4">
+<details class="group bg-surface-container-lowest border border-outline-variant/30 rounded-xl overflow-hidden">
+<summary class="flex justify-between items-center p-5 cursor-pointer font-bold text-on-surface hover:bg-surface-container-low transition-colors list-none">
+                    Apakah menerima pesanan catering/acara?
+                    <span class="material-symbols-outlined group-open:rotate-180 transition-transform">expand_more</span>
+</summary>
+<div class="p-5 text-on-surface-variant border-t border-outline-variant/10">
+                    Ya, kami menerima pesanan untuk berbagai acara seperti arisan, rapat kantor, hingga syukuran. Minimal pemesanan H-2 untuk kuantitas di atas 20 paket.
+                </div>
+</details>
+<details class="group bg-surface-container-lowest border border-outline-variant/30 rounded-xl overflow-hidden">
+<summary class="flex justify-between items-center p-5 cursor-pointer font-bold text-on-surface hover:bg-surface-container-low transition-colors list-none">
+                    Berapa lama sambalnya bisa bertahan?
+                    <span class="material-symbols-outlined group-open:rotate-180 transition-transform">expand_more</span>
+</summary>
+<div class="p-5 text-on-surface-variant border-t border-outline-variant/10">
+                    Dalam suhu ruangan bisa tahan hingga 2 minggu (segel belum dibuka). Jika sudah dibuka, kami sarankan simpan di dalam kulkas agar tahan lebih lama (hingga 1 bulan).
+                </div>
+</details>
+</div>
+</section>
+<!-- Location & Contact -->
+<section class="px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto py-stack-lg" id="kontak">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-stack-lg items-center">
+<div class="space-y-6">
+<h2 class="font-headline-lg">Kunjungi Tempat Kami</h2>
+<div class="space-y-4">
+<div class="flex items-start gap-4">
+<span class="material-symbols-outlined text-primary mt-1">location_on</span>
+<p class="text-on-surface-variant">Jl. Raya Padang-Bukittinggi No. 45, <br>Kota Padang, Sumatera Barat.</p>
+</div>
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-primary">schedule</span>
+<p class="text-on-surface-variant">Setiap Hari: 09.00 - 22.00 WIB</p>
+</div>
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-primary">call</span>
+<p class="text-on-surface-variant">+62 895-3227-60668</p>
+</div>
+</div>
+</div>
+<div class="rounded-2xl overflow-hidden h-80 shadow-lg border-4 border-white">
+<img class="w-full h-full object-cover" data-location="Padang" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAyZCTmCbAKbBjrKWKRgw2IOMKRizkEUjvyAYv1wzoXu9k_QaN4dsFeiYPljMyDLwIG1mMQSWOFq0fPPyTz-rHWgmvEKxHRdO17aIBFyjnvawrEK8xEkDDD8YQ2SDlS9ktKV2_dZ1mSDw5x7Au7hdzkoqtPsRuQZyjuvuv1QlVrfOYcRk8i5HkOZ8Fl42JEHTPUNY77kFRJkMnu0KDd8W20pdT-6uE9z-ol6LDLEUG_XKd3BPcL0gu9fA">
+</div>
+</div>
+</section>
+<!-- Footer -->
+<footer class="bg-surface-container-lowest border-t border-primary/10 py-stack-lg">
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-gutter px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto">
+<div class="space-y-4">
+<span class="font-display-lg text-title-md text-primary italic">Ayam Sambal Cabe Ijo<br>Uni As</span>
+<p class="text-sm text-on-surface-variant">Dibuat Dengan Bahan Murni Dan Segar Oleh Uni As.</p>
+</div>
+<div class="space-y-4">
+<h4 class="font-bold text-on-surface uppercase text-xs tracking-wider">Quick Links</h4>
+<nav class="flex flex-col gap-2">
+<a class="text-on-surface-variant hover:text-primary hover:underline transition-all text-sm" href="#">WhatsApp</a>
+<a class="text-on-surface-variant hover:text-primary hover:underline transition-all text-sm" href="#">Location</a>
+</nav>
+</div>
+</div>
+<div class="text-center mt-12 pt-8 border-t border-outline-variant/10">
+<p class="text-xs text-on-surface-variant">© 2025 Ayam Sambal Cabe Ijo Uni As.</p>
+</div>
+</footer>
+<!-- Shopping Cart Drawer -->
+<div class="fixed inset-0 bg-black/50 z-[60] hidden backdrop-blur-sm transition-opacity" id="cart-overlay" onclick="toggleCart()"></div>
+<div class="cart-drawer fixed top-0 right-0 h-full w-full max-w-md bg-white z-[70] shadow-2xl flex flex-col" id="cart-drawer">
+<div class="p-6 border-b border-outline-variant/30 flex justify-between items-center bg-primary text-white">
+<h2 class="font-title-md flex items-center gap-2">
+<span class="material-symbols-outlined">shopping_basket</span>
+                Keranjang Belanja
+            </h2>
+<button class="material-symbols-outlined p-2 hover:bg-black/10 rounded-full" onclick="toggleCart()">close</button>
+</div>
+<div class="flex-grow p-6 overflow-y-auto space-y-4" id="cart-items">
+<!-- Empty state -->
+<div class="text-center py-20 space-y-4" id="empty-cart">
+<span class="material-symbols-outlined text-6xl text-outline-variant">remove_shopping_cart</span>
+<p class="text-on-surface-variant">Keranjang Anda masih kosong.</p>
+</div>
+</div>
+<div class="p-6 border-t border-outline-variant/30 space-y-6 bg-surface-container-low">
+<form class="space-y-3" id="order-form">
+<input class="w-full rounded-lg border-outline-variant focus:border-primary focus:ring-1 focus:ring-primary py-3 px-4 text-sm" id="cust-name" placeholder="Nama Lengkap" required="" type="text">
+<textarea class="w-full rounded-lg border-outline-variant focus:border-primary focus:ring-1 focus:ring-primary py-3 px-4 text-sm" id="cust-address" placeholder="Alamat Pengiriman (Kecamatan/Kota)" required="" rows="2"></textarea>
+</form>
+<div class="space-y-2">
+<div class="flex justify-between text-sm text-on-surface-variant">
+<span class="">Subtotal</span>
+<span class="" id="cart-subtotal">Rp0</span>
+</div>
+<div class="flex justify-between font-bold text-lg text-primary">
+<span class="">Total</span>
+<span class="" id="cart-total">Rp0</span>
+</div>
+</div>
+<button class="w-full bg-tertiary text-white py-4 rounded-xl font-bold shadow-lg flex items-center justify-center gap-2 hover:bg-tertiary-container transition-all active:scale-95" onclick="sendOrder()">
+                Kirim Pesanan via WhatsApp
+                <span class="material-symbols-outlined">send</span>
+</button>
+</div>
+</div>
+<script>
+        let cart = [];
+
+        function toggleCart() {
+            const drawer = document.getElementById('cart-drawer');
+            const overlay = document.getElementById('cart-overlay');
+            drawer.classList.toggle('open');
+            overlay.classList.toggle('hidden');
+        }
+
+        function addToCart(name, price) {
+            const existingItem = cart.find(item => item.name === name);
+            if (existingItem) {
+                existingItem.qty += 1;
+            } else {
+                cart.push({ name, price, qty: 1 });
+            }
+            updateCartUI();
+            
+            const badge = document.getElementById('cart-badge');
+            badge.classList.add('scale-125');
+            setTimeout(() => badge.classList.remove('scale-125'), 200);
+        }
+
+        function updateCartUI() {
+            const cartList = document.getElementById('cart-items');
+            const emptyState = document.getElementById('empty-cart');
+            const badge = document.getElementById('cart-badge');
+            const totalEl = document.getElementById('cart-total');
+            const subtotalEl = document.getElementById('cart-subtotal');
+            
+            if (cart.length === 0) {
+                cartList.innerHTML = '';
+                cartList.appendChild(emptyState);
+                badge.innerText = '0';
+                totalEl.innerText = 'Rp0';
+                subtotalEl.innerText = 'Rp0';
+                return;
+            }
+
+            if (emptyState) emptyState.remove();
+            cartList.innerHTML = '';
+            
+            let total = 0;
+            cart.forEach((item, index) => {
+                total += item.price * item.qty;
+                const itemEl = document.createElement('div');
+                itemEl.className = 'flex justify-between items-center bg-white p-4 rounded-lg shadow-sm border border-outline-variant/10';
+                itemEl.innerHTML = `
+                    <div class="flex-grow">
+                        <p class="font-bold text-sm">${item.name}</p>
+                        <p class="text-primary text-xs">Rp${item.price.toLocaleString('id-ID')} x ${item.qty}</p>
+                    </div>
+                    <div class="flex items-center gap-2">
+                        <button onclick="updateQty(${index}, -1)" class="w-8 h-8 rounded-full border border-outline-variant flex items-center justify-center hover:bg-surface-container-high transition-colors">-</button>
+                        <span class="text-sm font-bold w-4 text-center">${item.qty}</span>
+                        <button onclick="updateQty(${index}, 1)" class="w-8 h-8 rounded-full border border-outline-variant flex items-center justify-center hover:bg-surface-container-high transition-colors">+</button>
+                    </div>
+                `;
+                cartList.appendChild(itemEl);
+            });
+
+            badge.innerText = cart.reduce((sum, item) => sum + item.qty, 0);
+            totalEl.innerText = `Rp${total.toLocaleString('id-ID')}`;
+            subtotalEl.innerText = `Rp${total.toLocaleString('id-ID')}`;
+        }
+
+        function updateQty(index, delta) {
+            cart[index].qty += delta;
+            if (cart[index].qty <= 0) {
+                cart.splice(index, 1);
+            }
+            updateCartUI();
+        }
+
+        function sendOrder() {
+            const name = document.getElementById('cust-name').value;
+            const address = document.getElementById('cust-address').value;
+
+            if (!name || !address) {
+                alert('Silakan lengkapi nama dan alamat pengiriman.');
+                return;
+            }
+
+            if (cart.length === 0) {
+                alert('Keranjang masih kosong!');
+                return;
+            }
+
+            let orderText = `Halo Uni As! Saya ingin memesan:\n\n`;
+            let total = 0;
+            cart.forEach(item => {
+                orderText += `- ${item.name} (${item.qty}x) = Rp${(item.price * item.qty).toLocaleString('id-ID')}\n`;
+                total += item.price * item.qty;
+            });
+            orderText += `\nTotal: Rp${total.toLocaleString('id-ID')}\n\nNama: ${name}\nAlamat: ${address}\n\nTerima kasih!`;
+
+            const waUrl = `https://wa.me/6281234567890?text=${encodeURIComponent(orderText)}`;
+            window.open(waUrl, '_blank');
+        }
+    </script>
+
+
+
+
+</body></html>
